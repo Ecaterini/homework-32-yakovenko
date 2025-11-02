@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie search</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="title">Movie search app</h1>
+
+    <div class="search">
+      <div class="search__group search__group--input">
+        <label class="search__label-input" for="search">Movie search</label>
+        <input class="search__input" id="search" type="search" placeholder="Start typing the title of the movie..."
+          autocomplete="off" aria-live="polite">
+      </div>
+    </div>
+    <div id="status" class="status"></div>
+    <div class="movies" id="movies-list"></div>
+    <!-- Recent searches -->
+    <div id="recent" class="section">
+      <h2 class="section__title">Recent searches</h2>
+      <div id="recent-chips" class="chips"></div>
+    </div>
+    <!-- Popular searches -->
+    <div id="popular" class="section">
+      <h2 class="section__title">Popular searches</h2>
+      <div class="chips" id="popular-chips"></div>
+    </div>
+    <!-- Quick picks (recommendations) -->
+    <div id="quick" class="section">
+      <h2 class="section__title">Quick picks</h2>
+      <div id="quick-grid" class="movies"></div>
+    </div>
+
+  </div>
+
+  <script src="main.js" defer></script>
+
+</body>
+
+</html>
